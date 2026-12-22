@@ -37,7 +37,7 @@ const workExperiences = [
         location: 'Mumbai, India (On-site)',
         accent: 'var(--cyan)',
         summary:
-            'Owned product definition, PRDs, API contracts, and multi-tier QA sign-offs across FactWise 3.0 and the next-generation FactWise 4.0 platform for manufacturing clients including Cyient DLM, Syrma SGS, and BKT.',
+            'Owned product definition, PRDs, API contracts, and multi-tier QA sign-offs across FactWise 3.0 and the next-generation FactWise 4.0 platform for enterprise manufacturing clients.',
         highlights: [
             {
                 lead: 'PM1 Ownership — Quote 4.0, Quote Calculator & Export-to-Quote:',
@@ -58,7 +58,7 @@ const workExperiences = [
         ],
         deepDive: [
             'Enforced a two-tier PM1/PM2 release sign-off protocol covering permissions across all backbone modules, dashboard sorting/filters, synonym-mapped bulk imports, approvals, revisions, audit logs, and multi-currency/UoM parity.',
-            'Validated client-specific pricing rules (such as Syrma SGS quote formulas), Incoterms, Event Revisions, and 3.0 vs. 4.0 Open API field parity across Item Directory, BOM Directory, and Seller Events exports.',
+            'Validated client-specific pricing and quote formula rules, Incoterms, Event Revisions, and 3.0 vs. 4.0 Open API field parity across Item Directory, BOM Directory, and Seller Events exports.',
             'Standardized in-app Help guidelines (migrating static panels to DB-backed video upload workflows) and built Python (Pandas, OpenPyXL) + Postman validation suites to eliminate UI-to-Excel formula discrepancies.'
         ],
         tags: [
