@@ -1,0 +1,22 @@
+.section-divider {
+    position: absolute;
+    top: -50px;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    line-height: 0;
+    z-index: 10;
+}
+
+.section-divider svg {
+    display: block;
+    width: calc(130% + 1.3px);
+    height: 50px;
+    transform: rotate(180deg);
+}
+
+.section-divider--flip {
+    top: auto;
+    bottom: -49px;
+    transform: rotate(180deg);
+}

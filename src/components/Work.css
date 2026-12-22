@@ -1,0 +1,269 @@
+.work {
+    background: var(--bg-primary);
+    border-top: var(--border-width) solid var(--border-color);
+    position: relative;
+    z-index: 1;
+}
+
+/* ─── Headline Impact Metrics ─── */
+.work__metrics {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto 44px;
+}
+
+.work-metric {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    height: 100%;
+    background: var(--bg-primary);
+}
+
+.work-metric__accent {
+    height: 8px;
+    width: 100%;
+    border-bottom: 2px solid var(--border-color);
+}
+
+.work-metric__content {
+    padding: 18px 20px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.work-metric__value {
+    font-family: var(--font-heading);
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    color: var(--text-dark);
+}
+
+.work-metric__label {
+    font-size: 13.5px;
+    line-height: 1.45;
+    color: #444;
+    font-weight: 500;
+}
+
+/* ─── Experience Cards ─── */
+.work__list {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.work-card {
+    overflow: hidden;
+    border-left: 8px solid var(--accent);
+}
+
+.work-card__topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 22px 26px 18px;
+    background: var(--bg-cream);
+    border-bottom: var(--border-width) solid var(--border-color);
+}
+
+.work-card__header-left {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.work-card__company-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.work-card__company {
+    font-family: var(--font-heading);
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--text-dark);
+    text-decoration: none;
+}
+
+a.work-card__company:hover {
+    text-decoration: underline;
+}
+
+.work-card__company-tag {
+    font-family: var(--font-heading);
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    padding: 3px 10px;
+    border: 2px solid var(--border-color);
+    color: var(--text-dark);
+}
+
+.work-card__role {
+    font-family: var(--font-heading);
+    font-size: 23px;
+    font-weight: 700;
+    line-height: 1.25;
+    color: var(--text-dark);
+}
+
+.work-card__meta {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 6px;
+}
+
+.work-card__period {
+    font-family: var(--font-heading);
+    font-size: 12px;
+    font-weight: 700;
+    padding: 5px 12px;
+    background: var(--text-dark);
+    color: var(--text-light);
+    white-space: nowrap;
+}
+
+.work-card__location {
+    font-size: 13px;
+    font-weight: 600;
+    color: #555;
+}
+
+.work-card__body {
+    padding: 24px 26px 26px;
+}
+
+.work-card__summary {
+    font-size: 15.5px;
+    line-height: 1.65;
+    color: #333;
+    margin-bottom: 18px;
+    padding-bottom: 16px;
+    border-bottom: 2px dashed rgba(26, 26, 26, 0.18);
+}
+
+.work-card__bullets {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+}
+
+.work-card__bullet {
+    position: relative;
+    padding-left: 18px;
+    font-size: 14.5px;
+    line-height: 1.6;
+    color: #222;
+}
+
+.work-card__bullet::before {
+    content: '▸';
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-weight: 700;
+    color: var(--text-dark);
+}
+
+.work-card__deepdive {
+    margin-bottom: 20px;
+}
+
+.work-card__toggle {
+    font-family: var(--font-heading);
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    padding: 8px 14px;
+    background: var(--bg-primary);
+    border: 2px solid var(--border-color);
+    box-shadow: 3px 3px 0 var(--border-color);
+    cursor: pointer;
+    transition: transform 0.12s ease, box-shadow 0.12s ease, background 0.12s ease;
+}
+
+.work-card__toggle:hover {
+    background: var(--bg-cream);
+    transform: translate(-1px, -1px);
+    box-shadow: 4px 4px 0 var(--border-color);
+}
+
+.work-card__deepdive-list {
+    margin-top: 12px;
+    padding: 14px 18px 14px 32px;
+    background: var(--bg-cream);
+    border: 2px solid var(--border-color);
+    border-left: 5px solid var(--accent);
+    font-size: 14px;
+    line-height: 1.6;
+    color: #333;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.work-card__tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.work-card__tag {
+    font-family: var(--font-heading);
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    padding: 4px 10px;
+    background: var(--bg-cream);
+    border: 2px solid var(--border-color);
+}
+
+@media (max-width: 1024px) {
+    .work__metrics {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .work__metrics {
+        grid-template-columns: 1fr;
+        gap: 14px;
+        margin-bottom: 32px;
+    }
+
+    .work-card__topbar {
+        padding: 18px 18px 14px;
+    }
+
+    .work-card__meta {
+        align-items: flex-start;
+    }
+
+    .work-card__body {
+        padding: 18px;
+    }
+
+    .work-card__role {
+        font-size: 19px;
+    }
+}

@@ -1,0 +1,118 @@
+.marquee-container {
+    width: 100%;
+    overflow: hidden;
+    background: var(--yellow);
+    border-top: var(--border-width) solid var(--border-color);
+    border-bottom: var(--border-width) solid var(--border-color);
+    padding: 12px 0;
+    white-space: nowrap;
+    position: relative;
+    z-index: 2;
+}
+
+.marquee-content {
+    display: inline-flex;
+}
+
+.marquee-item {
+    display: flex;
+    align-items: center;
+    margin-right: 60px;
+}
+
+.marquee-text {
+    font-family: var(--font-heading);
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--text-dark);
+    text-transform: uppercase;
+    margin-right: 20px;
+    letter-spacing: 1px;
+}
+
+.marquee-text::after {
+    content: none;
+}
+
+.marquee-car {
+    color: #E62429;
+    transform: scaleX(-1);
+    filter: drop-shadow(2px 2px 0px rgba(0, 0, 0, 0.2));
+    position: relative;
+    animation: car-bounce 0.6s ease-in-out infinite;
+}
+
+/* Bouncing wheels animation */
+@keyframes car-bounce {
+
+    0%,
+    100% {
+        transform: scaleX(-1) translateY(0);
+    }
+
+    50% {
+        transform: scaleX(-1) translateY(-3px);
+    }
+}
+
+/* Flame trail behind the car */
+.marquee-item::after {
+    content: '🔥';
+    font-size: 18px;
+    margin-left: -8px;
+    animation: flame-flicker 0.3s ease-in-out infinite alternate;
+    filter: blur(0.5px);
+}
+
+@keyframes flame-flicker {
+    0% {
+        opacity: 0.6;
+        transform: scale(1) translateX(0);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1.15) translateX(-2px);
+    }
+}
+
+/* Speed lines behind car */
+.marquee-car::before {
+    content: '';
+    position: absolute;
+    right: -30px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 25px;
+    height: 2px;
+    background: linear-gradient(to left, transparent, #E62429);
+    animation: speed-lines 0.4s ease-in-out infinite alternate;
+}
+
+@keyframes speed-lines {
+    0% {
+        width: 15px;
+        opacity: 0.3;
+    }
+
+    100% {
+        width: 30px;
+        opacity: 0.8;
+    }
+}
+
+@media (max-width: 768px) {
+    .marquee-text {
+        font-size: 16px;
+        margin-right: 10px;
+    }
+
+    .marquee-item {
+        margin-right: 30px;
+    }
+
+    .marquee-car {
+        width: 30px;
+        height: 30px;
+    }
+}
