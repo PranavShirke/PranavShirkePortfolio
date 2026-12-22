@@ -33,7 +33,7 @@ const workExperiences = [
         company: 'FactWise',
         companyTag: 'B2B Enterprise SaaS • Source-to-Pay',
         companyUrl: 'https://factwise.io/',
-        period: 'June 2026 – Dec 2026 (6 Months)',
+        period: 'June 2026 – Now',
         location: 'Mumbai, India (On-site)',
         accent: 'var(--cyan)',
         summary:
@@ -41,30 +41,30 @@ const workExperiences = [
         highlights: [
             {
                 lead: 'PM1 Ownership — Quote 4.0, Quote Calculator & Export-to-Quote:',
-                text: 'Authored PRDs, user flows, and edge-case matrices for multi-BOM selection, project-to-quote item ordering parity, customer quote templates, and conditional (if/else) cost-formula engines across UI calculators and Excel exports.'
+                text: 'Authored PRDs, user flows, and edge-case matrices for multi-BOM selection, project-to-quote item ordering parity, customer quote templates, Document Designer, and conditional (if/else) cost-formula engines across UI calculators and Excel exports.'
+            },
+            {
+                lead: 'Quote Agent & AI Agent APIs:',
+                text: 'Defined and validated Quote Agent workflows and AI agent API modifications with RBAC permission enforcement, enabling conversational quote actions and automated procurement data retrieval.'
             },
             {
                 lead: 'Dynamic, Vendor & Historical Analytics 4.0:',
                 text: 'Defined functional specs and shipped Pricing Repository automation scripts to surface cheapest historical rates and auto-fill pricing across procurement workflows.'
             },
             {
-                lead: 'Open APIs & Bulk ERP Sync:',
-                text: 'Designed payload schemas and validated bulk PATCH and bulk disable endpoints across 6 modules (Requisitions, Items, Vendors, Customers, Projects, Quotes), including AI agent API modifications and RBAC permission checks.'
-            },
-            {
-                lead: 'Scale Testing & 3.0 → 4.0 Platform Migration:',
-                text: 'Executed 3,000+ line-item asynchronous load tests, designed scalable DB workflows for 50K+ client records, and built JDBC/PostgreSQL scripts for data migrations.'
+                lead: 'Open APIs, Scale Testing & 3.0 → 4.0 Migration:',
+                text: 'Designed bulk PATCH/disable Open APIs across 6+ modules (including POs & ERP code updates), ran 3,000+ item async load tests for 50K+ client records, and built JDBC/PostgreSQL migration scripts.'
             }
         ],
         deepDive: [
-            'Enforced a two-tier PM1/PM2 release sign-off protocol covering permissions, dashboard sorting/filters, synonym-mapped bulk imports, approvals, revisions, audit logs, and multi-currency/UoM parity.',
-            'Validated client-specific pricing rules (such as Syrma SGS quote formulas), Incoterms, and Event Revisions across Item Directory, BOM Directory, and Seller Events exports.',
-            'Built Python (Pandas, OpenPyXL) validation scripts and Postman OpenAPI suites to eliminate discrepancies between web calculator outputs and downloaded Excel templates.'
+            'Enforced a two-tier PM1/PM2 release sign-off protocol covering permissions across all backbone modules, dashboard sorting/filters, synonym-mapped bulk imports, approvals, revisions, audit logs, and multi-currency/UoM parity.',
+            'Validated client-specific pricing rules (such as Syrma SGS quote formulas), Incoterms, Event Revisions, and 3.0 vs. 4.0 Open API field parity across Item Directory, BOM Directory, and Seller Events exports.',
+            'Standardized in-app Help guidelines (migrating static panels to DB-backed video upload workflows) and built Python (Pandas, OpenPyXL) + Postman validation suites to eliminate UI-to-Excel formula discrepancies.'
         ],
         tags: [
             'Product Strategy & PRDs',
             'PM1 Ownership',
-            'Quote 4.0',
+            'Quote 4.0 & Quote Agent',
             'Open APIs & ERP Sync',
             'Dynamic Analytics',
             'Conditional Formulas',
